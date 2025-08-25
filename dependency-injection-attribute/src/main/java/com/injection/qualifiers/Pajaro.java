@@ -8,7 +8,7 @@ import org.springframework.stereotype.Component;
 @Component
 public class Pajaro extends Animal implements Volador {
 
-    public Pajaro(@Value("Ricky") String name, @Value("2") String age) {
+    public Pajaro(@Value("Pájaro Ricky") String name, @Value("2") String age) {
         super(name, age);
     }
 
