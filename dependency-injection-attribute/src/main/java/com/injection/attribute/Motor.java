@@ -9,7 +9,6 @@ import org.springframework.stereotype.Component;
 @Component
 public class Motor {
     
-    @Value("XL1")
     private String marca;
     @Value("1982")
     private Integer modelo;
@@ -24,6 +23,8 @@ public class Motor {
     public String getMarca() {
         return marca;
     }
+
+    @Value("XL1")
     public void setMarca(String marca) {
         this.marca = marca;
     }

@@ -16,8 +16,6 @@ public class Coche {
 
     public Coche() {}
 
-    // Agregamos @Autowired al constructor para la inyección
-    @Autowired
     public Coche(@Value("VW") String marca, @Value("1981") Integer modelo, Motor motor) {
         this.marca = marca;
         this.modelo = modelo;
@@ -39,6 +37,9 @@ public class Coche {
     public Motor getMotor() {
         return motor;
     }
+
+    // Agregamos @Autowired al setter para la inyección
+    @Autowired
     public void setMotor(Motor motor) {
         this.motor = motor;
     }
