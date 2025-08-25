@@ -10,7 +10,7 @@ import org.springframework.stereotype.Component;
 public class Nido {
     
     @Autowired
-    @Qualifier("pajaro")
+    //@Qualifier("pajaro")
     private Animal animal;
 
     private final Logger log = LoggerFactory.getLogger("Nido");
