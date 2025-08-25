@@ -1,0 +1,22 @@
+package com.injection.qualifiers;
+
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.beans.factory.annotation.Qualifier;
+import org.springframework.stereotype.Component;
+
+@Component
+public class Nido {
+    
+    @Autowired
+    @Qualifier("pajaro")
+    private Animal animal;
+
+    private final Logger log = LoggerFactory.getLogger("Nido");
+
+    public void imprimir() {
+        log.info("Mi nido tiene al animal {}", animal.getName());
+    }
+
+}

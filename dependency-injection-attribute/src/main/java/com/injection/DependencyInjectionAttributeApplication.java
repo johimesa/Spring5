@@ -8,6 +8,7 @@ import org.springframework.context.ConfigurableApplicationContext;
 
 import com.injection.qualifiers.Animal;
 import com.injection.qualifiers.Avion;
+import com.injection.qualifiers.Nido;
 import com.injection.qualifiers.Pajaro;
 import com.injection.qualifiers.Perro;
 
@@ -35,6 +36,10 @@ public class DependencyInjectionAttributeApplication {
 		//Animal animal = context.getBean("pajaro", Animal.class);
 		Animal animal = context.getBean("perro", Animal.class);
 		log.info("Animal name={} - age={}", animal.getName(), animal.getAge());
+
+
+		Nido nido = context.getBean(Nido.class);
+		nido.imprimir();
 	}
 
 }
