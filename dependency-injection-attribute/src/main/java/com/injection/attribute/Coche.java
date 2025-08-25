@@ -1,11 +1,22 @@
 package com.injection.attribute;
 
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.beans.factory.annotation.Value;
+import org.springframework.stereotype.Component;
 
+/**
+ * Etiquetamos con el stereotype @Component a la clase
+ */
+@Component
 public class Coche {
 
+    @Value("VW")
     private String marca;
+    @Value("1981")
     private Integer modelo;
+    
+    // Agregamos @Autowired al atributo para la inyección
+    @Autowired
     private Motor motor;
 
     public Coche() {}

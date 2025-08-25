@@ -1,8 +1,17 @@
 package com.injection.attribute;
 
+import org.springframework.beans.factory.annotation.Value;
+import org.springframework.stereotype.Component;
+
+/**
+ * Etiquetamos con el stereotype @Component a la clase
+ */
+@Component
 public class Motor {
     
+    @Value("XL1")
     private String marca;
+    @Value("1982")
     private Integer modelo;
 
     public Motor() {}
